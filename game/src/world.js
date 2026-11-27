@@ -637,6 +637,7 @@ export function createWorld(seed) {
       state.banner = 'RUN! THANKSGIVING IS COMING!';
       state.bannerTimer = 2.2;
       state.events.push({ type: 'start' });
+      return state.events.splice(0, state.events.length);
     },
     /** Advance the simulation by dt seconds, applying queued actions first. */
     step(dt, actions) {
